@@ -1,0 +1,21 @@
+name: dbt_databricks_project
+version: '1.0.0'
+config-version: 2
+
+profile: databricks_project
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  dbt_databricks_project:
+    staging:
+      +materialized: view
+      +file_format: delta
+    marts:
+      +materialized: table
+      +file_format: delta

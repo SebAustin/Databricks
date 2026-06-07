@@ -1,0 +1,14 @@
+# Copy to ~/.dbt/profiles.yml and fill in your workspace values.
+# Do NOT commit profiles.yml to version control.
+
+databricks_project:
+  target: dev
+  outputs:
+    dev:
+      type: databricks
+      catalog: learning
+      schema: silver
+      host: https://<your-workspace>.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/<warehouse-id>
+      token: <your-personal-access-token>
+      threads: 4

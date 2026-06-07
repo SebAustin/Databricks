@@ -1,0 +1,18 @@
+# Virtual environment
+databricks-env/
+dbt-env/
+
+# dbt artifacts
+target/
+dbt_packages/
+logs/
+
+# Secrets
+.env
+*.p8
+profiles.yml
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
